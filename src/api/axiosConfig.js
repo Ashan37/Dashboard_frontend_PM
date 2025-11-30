@@ -2,7 +2,7 @@ import axios from "axios";
 import { useAuthStore } from "../store/authStore";
 
 const instance = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "https://dashboardbackendpm-production.up.railway.app/api/",
 });
 
 instance.interceptors.request.use((config) => {
